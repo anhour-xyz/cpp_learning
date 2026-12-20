@@ -8,7 +8,7 @@ int main() {
     double price = 20.0;
     char letter = 'A';
     bool excellent = true;
-    std::string name = "Anna"
+    std::string name = "Anna";
     std::cout << age << "\n";
     std::cout << letter << "\n";
     return 0;
