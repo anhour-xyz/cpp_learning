@@ -1,9 +1,4 @@
-# Language Learning
-
- C++ language learning
-
-<br>
-
+# C++ Notes
 ## Run C++
 
 ```bash
@@ -12,5 +7,4 @@ export PATH="/c/msys64/ucrt64/bin:$PATH"
 g++ basics.c++ -o basics.exe
 ./basics.exe
 ```
-
 <br>
